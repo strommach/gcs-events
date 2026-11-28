@@ -5,8 +5,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { dbMode } from './db/client.js'
 import { initSchema } from './db/schema.js'
-import { requireAuth, sessionMiddleware } from './lib/auth.js'
+import { sessionMiddleware } from './lib/auth.js'
 import { authRoutes } from './routes/auth.js'
+import { eventsRoutes } from './routes/events.js'
+import { homeRoutes } from './routes/home.js'
 import type { AppEnv } from './types.js'
 
 export const app = new Hono<AppEnv>()
@@ -35,14 +37,10 @@ app.get('/health', (c) => c.json({ ok: true, dbMode }))
 // Session middleware on all app routes
 app.use('*', sessionMiddleware)
 
-// Public auth routes
+// Routes
 app.route('/', authRoutes)
-
-// Protected root placeholder (replaced in GCSEVE-55)
-app.get('/', requireAuth, (c) => {
-  const user = c.get('user')!
-  return c.text(`GCS Events — Bienvenido, ${user.name}`)
-})
+app.route('/', homeRoutes)
+app.route('/', eventsRoutes)
 
 const port = Number(process.env.PORT || 3000)
 
