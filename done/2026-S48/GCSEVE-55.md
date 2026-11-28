@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-55
 title: Home y CRUD de Eventos (listado, filtros, crear, editar, eliminar)
-status: doing
+status: done
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,7 @@ blocked_by:
   - GCSEVE-54
 created: 2026-11-28
 updated: 2026-11-28
-order: 10
+order: 280
 assignee: agent-antigravity
 ---
 
@@ -29,3 +29,9 @@ Construir la pantalla de inicio (`Global Consultancy Services`) y el CRUD comple
 - [ ] Formularios de creación (`/events/new`) y edición (`/events/:id/edit`) con validación de fechas coherentes
 - [ ] Al crear un evento, el usuario creador se registra automáticamente como `organizer` en `event_members`
 - [ ] Eliminación de evento restringida al organizador
+
+## Delivery
+
+- Commits: `c30c6d5`, `4e4bff7`
+- Summary: Home y CRUD completo de Eventos con filtros HTMX implementados
+- Checks: cd app && pnpm build
