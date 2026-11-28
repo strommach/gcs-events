@@ -5,6 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { dbMode } from './db/client.js'
 import { initSchema } from './db/schema.js'
+import { seedIfEmpty } from './db/seed.js'
 import { sessionMiddleware } from './lib/auth.js'
 import { authRoutes } from './routes/auth.js'
 import { chatRoutes } from './routes/chat.js'
@@ -56,6 +57,7 @@ const port = Number(process.env.PORT || 3000)
 
 async function main() {
   await initSchema()
+  await seedIfEmpty()
   serve({ fetch: app.fetch, port }, (info) => {
     console.log(`GCS Events running on http://localhost:${info.port} (db: ${dbMode})`)
   })

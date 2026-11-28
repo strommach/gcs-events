@@ -51,6 +51,14 @@ authRoutes.get('/login', (c) => {
       <div class="auth-footer">
         ¿No tienes cuenta? <a href="/signup">Crear cuenta</a>
       </div>
+      <div class="card" style="margin-top: 22px; padding: 12px 14px; font-size: 12.5px;">
+        <strong style="display:block; margin-bottom:6px;">Cuentas demo (clave: <code>gcs2026</code>)</strong>
+        <div class="muted">
+          Organizadora: <code>mariana.danae@gcs.com</code><br />
+          Staff: <code>diego.kaliz@gcs.com</code><br />
+          Miembro: <code>mariana.angie@gcs.com</code>
+        </div>
+      </div>
     </AuthLayout>,
   )
 })
