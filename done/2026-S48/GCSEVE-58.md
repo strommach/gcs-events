@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-58
 title: Tareas por Evento y vista global de Tareas (CRUD + cambio de estado HTMX)
-status: doing
+status: done
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,7 @@ blocked_by:
   - GCSEVE-57
 created: 2026-11-28
 updated: 2026-11-28
-order: 10
+order: 310
 assignee: agent-antigravity
 ---
 
@@ -28,3 +28,9 @@ Implementar la asignación y seguimiento de tareas dentro de cada evento (asigna
 - [ ] Cambio rápido de estado en línea vía HTMX (`Pending`, `InProgress`, `Review`, `Completed`), permitido al responsable, staff u organizador
 - [ ] Vista `/tasks` con resumen de pendientes y tabla filtrable por estado/asignación
 - [ ] Indicador visual para tareas vencidas no completadas
+
+## Delivery
+
+- Commits: `6a93ee9`, `b75361c`
+- Summary: Tareas por evento y tablero global /tasks con HTMX implementados
+- Checks: cd app && pnpm build
