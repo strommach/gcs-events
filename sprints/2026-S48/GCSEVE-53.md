@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-53
 title: Base del proyecto web (Hono, Turso/libSQL, schema SQL y layout CSS)
-status: todo
+status: doing
 type: chore
 epic: EPIC-08
 sprint: 2026-S48
@@ -13,6 +13,7 @@ labels:
 created: 2026-11-28
 updated: 2026-11-28
 order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
