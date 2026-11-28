@@ -8,6 +8,7 @@ import { initSchema } from './db/schema.js'
 import { sessionMiddleware } from './lib/auth.js'
 import { authRoutes } from './routes/auth.js'
 import { eventsRoutes } from './routes/events.js'
+import { exploreRoutes } from './routes/explore.js'
 import { homeRoutes } from './routes/home.js'
 import type { AppEnv } from './types.js'
 
@@ -41,6 +42,7 @@ app.use('*', sessionMiddleware)
 app.route('/', authRoutes)
 app.route('/', homeRoutes)
 app.route('/', eventsRoutes)
+app.route('/', exploreRoutes)
 
 const port = Number(process.env.PORT || 3000)
 
