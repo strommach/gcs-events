@@ -12,6 +12,7 @@ import { eventsRoutes } from './routes/events.js'
 import { exploreRoutes } from './routes/explore.js'
 import { homeRoutes } from './routes/home.js'
 import { membersRoutes } from './routes/members.js'
+import { tasksRoutes } from './routes/tasks.js'
 import type { AppEnv } from './types.js'
 
 export const app = new Hono<AppEnv>()
@@ -47,6 +48,7 @@ app.route('/', eventsRoutes)
 app.route('/', exploreRoutes)
 app.route('/', eventDetailRoutes)
 app.route('/', membersRoutes)
+app.route('/', tasksRoutes)
 
 const port = Number(process.env.PORT || 3000)
 
