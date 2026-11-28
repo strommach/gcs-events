@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-55
 title: Home y CRUD de Eventos (listado, filtros, crear, editar, eliminar)
-status: todo
+status: doing
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,8 @@ blocked_by:
   - GCSEVE-54
 created: 2026-11-28
 updated: 2026-11-28
-order: 30
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
