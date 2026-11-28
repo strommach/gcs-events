@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-57
 title: Vista Detalle de Evento y gestión de Miembros (Organizer, Staff, Member)
-status: todo
+status: doing
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,8 @@ blocked_by:
   - GCSEVE-56
 created: 2026-11-28
 updated: 2026-11-28
-order: 50
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
