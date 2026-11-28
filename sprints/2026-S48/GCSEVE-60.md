@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-60
 title: Datos semilla (seed), pulido visual y validaciones UX
-status: todo
+status: doing
 type: chore
 epic: EPIC-08
 sprint: 2026-S48
@@ -15,7 +15,8 @@ blocked_by:
   - GCSEVE-59
 created: 2026-11-28
 updated: 2026-11-28
-order: 80
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
