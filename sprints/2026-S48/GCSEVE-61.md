@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-61
 title: Verificación integral (Turso cloud / SQLite local) y guía de ejecución
-status: todo
+status: doing
 type: chore
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,8 @@ blocked_by:
   - GCSEVE-60
 created: 2026-11-28
 updated: 2026-11-28
-order: 90
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
