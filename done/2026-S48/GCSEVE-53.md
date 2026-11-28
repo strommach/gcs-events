@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-53
 title: Base del proyecto web (Hono, Turso/libSQL, schema SQL y layout CSS)
-status: doing
+status: done
 type: chore
 epic: EPIC-08
 sprint: 2026-S48
@@ -12,7 +12,7 @@ labels:
   - fundamentos
 created: 2026-11-28
 updated: 2026-11-28
-order: 10
+order: 260
 assignee: agent-antigravity
 ---
 
@@ -26,3 +26,9 @@ Establecer la base técnica en `app/` usando HonoJS, `@libsql/client` (Turso clo
 - [ ] Esquema SQL idempotente creado al iniciar (`users`, `sessions`, `events`, `event_members`, `tasks`, `messages`)
 - [ ] Archivos estáticos servidos correctamente (`/public/css/tokens.css`, `/public/css/app.css`, `/public/js/app.js`, `/public/js/htmx.min.js`)
 - [ ] Layout base con topbar oscura (`#171b22`), navegación limpia y estilos de tarjetas, botones y tablas fieles a `references/`
+
+## Delivery
+
+- Commits: `58a2dd3`, `60d272d`
+- Summary: Base web Hono + libSQL + schema + CSS completada
+- Checks: cd app && pnpm build
