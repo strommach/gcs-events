@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-54
 title: Autenticación web (Login, Sign Up, sesiones y protección de rutas)
-status: todo
+status: doing
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,8 @@ blocked_by:
   - GCSEVE-53
 created: 2026-11-28
 updated: 2026-11-28
-order: 20
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
