@@ -9,6 +9,12 @@ MVP para centralizar la gestión de eventos corporativos de GCS. La aplicación 
 - [Cronograma y plan de recursos](docs/CRONOGRAMA.md): horas por tarea, responsables, herramientas, dependencias, Gantt y avance esperado.
 - [Avance del proyecto](AvanceProyecto.MA.md): documento de conceptualización y diseño de la Fase 1.
 
+## Prototipo de referencia
+
+- [demo/](demo/README.md): wireframe navegable de alta fidelidad con datos ficticios. Sirve como referencia visual y funcional para construir el MVP en Mendix.
+- Incluye consola interna, formulario público, check-in, tareas, calendario, tablero, comunicación y administración.
+- Para ejecutarlo: `cd demo && pnpm install && pnpm dev`.
+
 ## Tablero
 
 - `epics/`: 7 epics del MVP.
