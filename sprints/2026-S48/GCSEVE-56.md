@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-56
 title: Directorio de Eventos Publicados y flujo de unión como Miembro
-status: todo
+status: doing
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -15,7 +15,8 @@ blocked_by:
   - GCSEVE-55
 created: 2026-11-28
 updated: 2026-11-28
-order: 40
+order: 10
+assignee: agent-antigravity
 ---
 
 ## Context
