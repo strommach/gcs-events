@@ -7,9 +7,11 @@ import { dbMode } from './db/client.js'
 import { initSchema } from './db/schema.js'
 import { sessionMiddleware } from './lib/auth.js'
 import { authRoutes } from './routes/auth.js'
+import { eventDetailRoutes } from './routes/event-detail.js'
 import { eventsRoutes } from './routes/events.js'
 import { exploreRoutes } from './routes/explore.js'
 import { homeRoutes } from './routes/home.js'
+import { membersRoutes } from './routes/members.js'
 import type { AppEnv } from './types.js'
 
 export const app = new Hono<AppEnv>()
@@ -43,6 +45,8 @@ app.route('/', authRoutes)
 app.route('/', homeRoutes)
 app.route('/', eventsRoutes)
 app.route('/', exploreRoutes)
+app.route('/', eventDetailRoutes)
+app.route('/', membersRoutes)
 
 const port = Number(process.env.PORT || 3000)
 
