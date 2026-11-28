@@ -7,6 +7,7 @@ import { dbMode } from './db/client.js'
 import { initSchema } from './db/schema.js'
 import { sessionMiddleware } from './lib/auth.js'
 import { authRoutes } from './routes/auth.js'
+import { chatRoutes } from './routes/chat.js'
 import { eventDetailRoutes } from './routes/event-detail.js'
 import { eventsRoutes } from './routes/events.js'
 import { exploreRoutes } from './routes/explore.js'
@@ -49,6 +50,7 @@ app.route('/', exploreRoutes)
 app.route('/', eventDetailRoutes)
 app.route('/', membersRoutes)
 app.route('/', tasksRoutes)
+app.route('/', chatRoutes)
 
 const port = Number(process.env.PORT || 3000)
 
