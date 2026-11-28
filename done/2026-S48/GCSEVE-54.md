@@ -1,7 +1,7 @@
 ---
 id: GCSEVE-54
 title: Autenticación web (Login, Sign Up, sesiones y protección de rutas)
-status: doing
+status: done
 type: story
 epic: EPIC-08
 sprint: 2026-S48
@@ -14,7 +14,7 @@ blocked_by:
   - GCSEVE-53
 created: 2026-11-28
 updated: 2026-11-28
-order: 10
+order: 270
 assignee: agent-antigravity
 ---
 
@@ -28,3 +28,9 @@ Implementar registro (`Sign Up`), inicio de sesión (`Login`) y cierre de sesió
 - [ ] Inicio de sesión con verificación segura y creación de sesión en `sessions` + cookie `HttpOnly`
 - [ ] Middleware `requireAuth` que protege las rutas internas y redirige a `/login`
 - [ ] Pantallas `/login` y `/signup` con layout dividido (visual azul oceánico + formulario limpio)
+
+## Delivery
+
+- Commits: `784216e`, `a51f8a3`
+- Summary: Login, Sign Up, sesiones HttpOnly y middleware requireAuth implementados
+- Checks: cd app && pnpm build
