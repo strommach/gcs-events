@@ -1,15 +1,51 @@
 import { serve } from '@hono/node-server'
+import { serveStatic } from '@hono/node-server/serve-static'
 import { Hono } from 'hono'
+import fs from 'node:fs'
+import path from 'node:path'
+import { dbMode } from './db/client.js'
+import { initSchema } from './db/schema.js'
+import type { AppEnv } from './types.js'
 
-const app = new Hono()
+export const app = new Hono<AppEnv>()
+
+// Serve local htmx.min.js from node_modules
+const htmxPath = path.resolve(process.cwd(), 'node_modules/htmx.org/dist/htmx.min.js')
+app.get('/static/htmx.min.js', (c) => {
+  const js = fs.readFileSync(htmxPath, 'utf-8')
+  return c.body(js, 200, {
+    'Content-Type': 'application/javascript; charset=utf-8',
+    'Cache-Control': 'public, max-age=86400',
+  })
+})
+
+// Serve static CSS & JS from app/public
+app.use(
+  '/static/*',
+  serveStatic({
+    root: './public',
+    rewriteRequestPath: (p) => p.replace(/^\/static/, ''),
+  }),
+)
+
+app.get('/health', (c) => c.json({ ok: true, dbMode }))
 
 app.get('/', (c) => {
-  return c.text('Hello Hono!')
+  return c.text('GCS Events — initializing...')
 })
 
-serve({
-  fetch: app.fetch,
-  port: 3000
-}, (info) => {
-  console.log(`Server is running on http://localhost:${info.port}`)
-})
+const port = Number(process.env.PORT || 3000)
+
+async function main() {
+  await initSchema()
+  serve({ fetch: app.fetch, port }, (info) => {
+    console.log(`GCS Events running on http://localhost:${info.port} (db: ${dbMode})`)
+  })
+}
+
+if (process.env.NODE_ENV !== 'test') {
+  main().catch((err) => {
+    console.error('Failed to start server:', err)
+    process.exit(1)
+  })
+}
