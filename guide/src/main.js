@@ -1,6 +1,5 @@
 import './style.css'
 import heroBg from '../assets/marvin-meyer-SYTO3xs06fU-unsplash.jpg'
-import teamPhoto from '../assets/austin-distel-mpN7xjKQ_Ns-unsplash.jpg'
 
 const captureAssets = import.meta.glob('../assets/captures/*.png', {
   eager: true,
@@ -14,7 +13,6 @@ function findCaptureUrl(fragment) {
 
 const assetMap = {
   hero: heroBg,
-  team: teamPhoto,
   capture1: findCaptureUrl('9.11.46'),
   capture2: findCaptureUrl('9.12.24'),
   capture3: findCaptureUrl('9.12.43'),

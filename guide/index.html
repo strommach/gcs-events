@@ -31,7 +31,6 @@
           <a href="#preparacion" class="nav-link">Preparación</a>
           <a href="#pasos" class="nav-link">Paso a paso</a>
           <a href="#tabla-referencia" class="nav-link">Tabla resumen</a>
-          <a href="#guion-vivo" class="nav-link">Presentación en vivo</a>
         </nav>
 
         <span class="cloud-pill">
@@ -61,7 +60,7 @@
             <p class="hero-sub">
               Diseñada para probar en cualquier navegador la aplicación construida en
               <strong>Mendix</strong> y publicada en <strong>Mendix Cloud</strong>, incluyendo
-              validaciones controladas y un guion breve para presentar en vivo.
+              validaciones y errores controlados.
             </p>
             <div class="hero-actions">
               <a href="#pasos" class="btn btn-primary">
@@ -71,12 +70,13 @@
                 </svg>
                 Comenzar guía paso a paso
               </a>
-              <a href="#guion-vivo" class="btn btn-ghost">
+              <a href="#tabla-referencia" class="btn btn-ghost">
                 <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10" />
-                  <polyline points="12 6 12 12 16 14" />
+                  <rect width="18" height="18" x="3" y="3" rx="2" />
+                  <path d="M3 9h18" />
+                  <path d="M9 21V9" />
                 </svg>
-                Ver secuencia para presentación (3 min)
+                Ver tabla resumen
               </a>
             </div>
           </div>
@@ -95,8 +95,8 @@
               <span class="summary-label">Cuentas demo preconfiguradas</span>
             </div>
             <div class="summary-item">
-              <span class="summary-num">3 min</span>
-              <span class="summary-label">Secuencia lista para exponer</span>
+              <span class="summary-num">100%</span>
+              <span class="summary-label">Web en Mendix Cloud</span>
             </div>
           </aside>
         </div>
@@ -698,138 +698,6 @@
                 </tbody>
               </table>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Sección 4: Secuencia recomendada para la presentación en vivo -->
-      <section id="guion-vivo" class="section section-alt">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-kicker">Guion seleccionado para exponer</span>
-            <h2 class="section-title">Secuencia recomendada para la presentación en vivo</h2>
-            <p class="section-desc">
-              Una ruta sencilla de <strong>3 minutos</strong> en una sola sesión (sin cambiar de
-              navegador ni perder ritmo), que cubre el flujo principal y demuestra
-              <strong>dos validaciones controladas</strong> frente al público.
-            </p>
-          </div>
-
-          <div class="live-layout">
-            <ol class="timeline">
-              <li class="timeline-item">
-                <div class="timeline-time">0:00 – 0:30</div>
-                <div class="timeline-body">
-                  <div class="timeline-top">
-                    <h3>1. Inicio de sesión y panorama general</h3>
-                    <span class="tag-live">Flujo base</span>
-                  </div>
-                  <p>
-                    Entrar con <code>mariana.danae@gcs.com</code> / <code>gcs2026</code>. Mostrar
-                    en 15 segundos el <strong>Panel de inicio</strong> y la vista
-                    <strong>Explorar</strong> con los eventos publicados de GCS.
-                  </p>
-                </div>
-              </li>
-
-              <li class="timeline-item timeline-item-highlight">
-                <div class="timeline-time">0:30 – 1:15</div>
-                <div class="timeline-body">
-                  <div class="timeline-top">
-                    <h3>2. Crear evento + Error controlado de fechas</h3>
-                    <span class="tag-validation">Validación controlada #1</span>
-                  </div>
-                  <p>
-                    Pulsar <strong>+ Nuevo Evento</strong>, capturar <em>Foro Innovación GCS 2026</em>
-                    con <code>Fecha Final</code> anterior a <code>Fecha Inicio</code> y pulsar
-                    <strong>Guardar</strong> para evidenciar la alerta de validación. Corregir la
-                    fecha, marcar <code>Published</code> y guardar.
-                  </p>
-                </div>
-              </li>
-
-              <li class="timeline-item timeline-item-highlight">
-                <div class="timeline-time">1:15 – 1:55</div>
-                <div class="timeline-body">
-                  <div class="timeline-top">
-                    <h3>3. Alta de miembro + Bloqueo de registro duplicado</h3>
-                    <span class="tag-validation">Validación controlada #2</span>
-                  </div>
-                  <p>
-                    En la pestaña <strong>Miembros</strong>, agregar a
-                    <code>diego.kaliz@gcs.com</code> como <strong>Staff</strong>. Inmediatamente
-                    intentar agregarlo otra vez para mostrar en pantalla el bloqueo:
-                    <em>“Diego Kaliz ya pertenece a este evento.”</em>
-                  </p>
-                </div>
-              </li>
-
-              <li class="timeline-item">
-                <div class="timeline-time">1:55 – 2:35</div>
-                <div class="timeline-body">
-                  <div class="timeline-top">
-                    <h3>4. Crear tarea, asignar responsable y actualizar estado</h3>
-                    <span class="tag-live">Seguimiento</span>
-                  </div>
-                  <p>
-                    En <strong>Tareas</strong>, crear <em>Confirmar transmisión y pruebas de audio</em>
-                    asignada a <strong>Diego Kaliz</strong>. Cambiar su estado de
-                    <code>Pending</code> a <code>InProgress</code> y abrir la pestaña superior
-                    <strong>Tareas</strong> para confirmar que el seguimiento se actualiza al instante.
-                  </p>
-                </div>
-              </li>
-
-              <li class="timeline-item">
-                <div class="timeline-time">2:35 – 3:00</div>
-                <div class="timeline-body">
-                  <div class="timeline-top">
-                    <h3>5. Cierre en el Chat integrado por evento</h3>
-                    <span class="tag-live">Comunicación</span>
-                  </div>
-                  <p>
-                    Volver a la pestaña <strong>Chat</strong> del evento y enviar un mensaje grupal
-                    de bienvenida, destacando cómo toda la coordinación queda centralizada en
-                    <strong>Mendix Cloud</strong>.
-                  </p>
-                </div>
-              </li>
-            </ol>
-
-            <aside class="live-aside">
-              <div class="presenter-card">
-                <div class="presenter-media">
-                  <img
-                    data-asset="team"
-                    alt="Equipo revisando la demostración en conjunto"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="presenter-body">
-                  <h3>Consejos para el equipo durante la demo</h3>
-                  <ul class="tips-list">
-                    <li>
-                      <strong>Una sola sesión:</strong> toda la secuencia corre con la cuenta
-                      organizadora sin cierres ni cambios de ventana.
-                    </li>
-                    <li>
-                      <strong>Si repiten la demo:</strong> agreguen un sufijo al título del evento
-                      (por ejemplo, <em>Foro Innovación GCS 2026 - Demo 2</em>) para distinguirlo
-                      al instante.
-                    </li>
-                    <li>
-                      <strong>Enfatizar el control de errores:</strong> pausen 3 segundos al aparecer
-                      las alertas de fechas invertidas y miembro duplicado para que el público vea
-                      la validación real.
-                    </li>
-                    <li>
-                      <strong>Invitar al visitante:</strong> después de los 3 minutos, pueden ceder
-                      el teclado usando la sección <em>Paso a paso</em> como checklist.
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </aside>
           </div>
         </div>
       </section>
