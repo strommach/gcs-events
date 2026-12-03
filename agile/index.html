@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Evidencia del proceso ágil Scrumban del proyecto GCS Event Manager: carrusel de capturas del Product Backlog, tablero de avance, responsabilidades del equipo y resolución de obstáculos."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>GCS Event Manager — Evidencia del Proceso Ágil</title>
+  </head>
+  <body>
+    <!-- Barra superior -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#inicio" class="brand" aria-label="Evidencia Ágil GCS Event Manager">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <span>GCS Event Manager</span>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <span class="brand-sub">Proceso ágil</span>
+        </a>
+
+        <nav class="nav" aria-label="Secciones de la página">
+          <a href="#carrusel" class="nav-link active">Capturas</a>
+          <a href="#equipo" class="nav-link">Responsabilidades</a>
+          <a href="#obstaculo" class="nav-link">Obstáculo y decisión</a>
+        </nav>
+
+        <span class="method-pill">Scrumban · Mendix</span>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- Encabezado compacto -->
+      <section class="intro">
+        <div class="container intro-inner">
+          <div class="intro-copy">
+            <span class="kicker">Metodologías Ágiles · Global Consultancy Services</span>
+            <h1>Evidencia del proceso ágil</h1>
+            <p>
+              Cómo organizamos y entregamos <strong>GCS Event Manager</strong> en
+              <strong>Mendix</strong> y <strong>Mendix Cloud</strong> mediante un flujo
+              <strong>Scrumban</strong> con backlog priorizado, límites WIP y entregas cerradas por
+              sprint.
+            </p>
+          </div>
+          <div class="intro-stats" aria-label="Resumen de avance ágil">
+            <div class="stat-pill">
+              <strong>20 / 61</strong>
+              <span>Historias completadas (60 pts)</span>
+            </div>
+            <div class="stat-pill">
+              <strong>3 sprints</strong>
+              <span>Bloques cortos de ~4 días</span>
+            </div>
+            <div class="stat-pill">
+              <strong>WIP 3–4</strong>
+              <span>Control de trabajo en progreso</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección principal: Carrusel de capturas -->
+      <section id="carrusel" class="section">
+        <div class="container">
+          <div class="carousel-shell" role="region" aria-roledescription="carrusel" aria-label="Evidencia visual del proceso ágil">
+            <!-- Barra superior del carrusel -->
+            <div class="carousel-topbar">
+              <div class="carousel-tabs" role="tablist" aria-label="Seleccionar captura">
+                <button
+                  type="button"
+                  class="tab-btn active"
+                  role="tab"
+                  aria-selected="true"
+                  data-slide-to="0"
+                >
+                  <span class="tab-num">01</span>
+                  Product Backlog
+                </button>
+                <button
+                  type="button"
+                  class="tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-slide-to="1"
+                >
+                  <span class="tab-num">02</span>
+                  Tablero de avance
+                </button>
+                <button
+                  type="button"
+                  class="tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-slide-to="2"
+                >
+                  <span class="tab-num">03</span>
+                  Sprints cerrados
+                </button>
+              </div>
+
+              <div class="carousel-controls">
+                <span id="slide-counter" class="slide-counter" aria-live="polite">1 / 3</span>
+                <button type="button" id="prev-slide" class="ctrl-btn" aria-label="Captura anterior">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <button type="button" id="next-slide" class="ctrl-btn" aria-label="Siguiente captura">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+                <button type="button" id="zoom-slide" class="ctrl-btn ctrl-btn-text" aria-label="Ampliar captura actual">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6" />
+                    <path d="M9 21H3v-6" />
+                    <path d="M21 3l-7 7" />
+                    <path d="M3 21l7-7" />
+                  </svg>
+                  Ampliar
+                </button>
+              </div>
+            </div>
+
+            <!-- Escenario de imagen -->
+            <div class="carousel-stage" id="carousel-stage">
+              <div class="carousel-track" id="carousel-track">
+                <!-- Slide 1 -->
+                <figure class="slide" data-slide-index="0">
+                  <button type="button" class="slide-image-btn" data-open-lightbox="0" aria-label="Ampliar captura: Product Backlog y épicas priorizadas">
+                    <img
+                      data-asset="backlog"
+                      alt="Captura de épicas priorizadas Fundamentos y seguridad y Gestión de eventos con historias estimadas y responsables"
+                    />
+                  </button>
+                </figure>
+
+                <!-- Slide 2 -->
+                <figure class="slide" data-slide-index="1">
+                  <button type="button" class="slide-image-btn" data-open-lightbox="1" aria-label="Ampliar captura: Tablero de trabajo Scrumban">
+                    <img
+                      data-asset="board"
+                      alt="Captura del tablero Scrumban con columnas Backlog, To do, Doing con límite 3, Review con límite 4 y Done con 20 tareas completadas"
+                    />
+                  </button>
+                </figure>
+
+                <!-- Slide 3 -->
+                <figure class="slide" data-slide-index="2">
+                  <button type="button" class="slide-image-btn" data-open-lightbox="2" aria-label="Ampliar captura: Avance y cierre de Sprints 1 y 2">
+                    <img
+                      data-asset="sprints"
+                      alt="Captura del cierre de Sprint 1 Fundamentos con 17 de 17 puntos y Sprint 2 Eventos con 19 de 19 puntos entregados"
+                    />
+                  </button>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Explicación breve sincronizada con la captura activa -->
+            <div class="carousel-caption" aria-live="polite">
+              <div class="caption-main">
+                <span id="caption-kicker" class="caption-kicker"></span>
+                <h2 id="caption-title" class="caption-title"></h2>
+                <p id="caption-desc" class="caption-desc"></p>
+              </div>
+              <ul id="caption-highlights" class="caption-highlights"></ul>
+            </div>
+
+            <!-- Miniaturas de navegación rápida -->
+            <div class="thumbs-strip" aria-label="Vista previa de las tres capturas">
+              <button type="button" class="thumb active" data-slide-to="0">
+                <img data-asset="backlog" alt="" />
+                <span><strong>01.</strong> Backlog y épicas</span>
+              </button>
+              <button type="button" class="thumb" data-slide-to="1">
+                <img data-asset="board" alt="" />
+                <span><strong>02.</strong> Tablero Scrumban</span>
+              </button>
+              <button type="button" class="thumb" data-slide-to="2">
+                <img data-asset="sprints" alt="" />
+                <span><strong>03.</strong> Cierre de sprints</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bloque 2: Distribución de responsabilidades -->
+      <section id="equipo" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Organización del equipo</span>
+            <h2>Distribución de responsabilidades</h2>
+            <p>
+              Cada integrante mantuvo un rol principal con iniciales visibles en el tablero
+              (<code>MD</code>, <code>MA</code>, <code>DK</code>, <code>OD</code>), colaborando de
+              forma flexible para mantener el ritmo de entrega.
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="member-card">
+              <div class="member-head">
+                <span class="avatar avatar-po" aria-hidden="true">MD</span>
+                <div>
+                  <h3>Mariana Danae</h3>
+                  <span class="role-badge role-po">Product Owner</span>
+                </div>
+              </div>
+              <p>
+                Priorización del Product Backlog, líder de la épica <em>Gestión de eventos</em>,
+                diseño de pantallas, pruebas funcionales y validación de entrega.
+              </p>
+            </article>
+
+            <article class="member-card">
+              <div class="member-head">
+                <span class="avatar avatar-sm" aria-hidden="true">MA</span>
+                <div>
+                  <h3>Mariana Angie</h3>
+                  <span class="role-badge role-sm">Scrum Master</span>
+                </div>
+              </div>
+              <p>
+                Configuración del tablero Scrumban, control de límites WIP, seguimiento diario,
+                pruebas de humo y usuario (<code>GCSEVE-11</code>) y documentación.
+              </p>
+            </article>
+
+            <article class="member-card">
+              <div class="member-head">
+                <span class="avatar avatar-dev" aria-hidden="true">DK</span>
+                <div>
+                  <h3>Diego Kaliz</h3>
+                  <span class="role-badge role-dev">Development Team</span>
+                </div>
+              </div>
+              <p>
+                Líder de la épica <em>Fundamentos y seguridad</em>: estructura en Mendix, modelo de
+                datos, módulos de eventos y miembros, y despliegue en Mendix Cloud.
+              </p>
+            </article>
+
+            <article class="member-card">
+              <div class="member-head">
+                <span class="avatar avatar-dev" aria-hidden="true">OD</span>
+                <div>
+                  <h3>Orlando Daniel</h3>
+                  <span class="role-badge role-dev">Development Team</span>
+                </div>
+              </div>
+              <p>
+                Autenticación (login y registro), roles y seguridad base, módulo de tareas por
+                evento, chat grupal/privado y ajustes de reglas de acceso.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bloque 3: Obstáculo, decisión y resultado -->
+      <section id="obstaculo" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Adaptación en la práctica</span>
+            <h2>Obstáculos, decisiones tomadas y resultados</h2>
+            <p>
+              Dos situaciones reales que surgieron durante el desarrollo y cómo las resolvimos con
+              enfoque ágil.
+            </p>
+          </div>
+
+          <div class="cases-stack">
+            <!-- Caso 1: Cambio de alcance por tiempo -->
+            <article class="case-card">
+              <div class="case-header">
+                <span class="case-tag case-tag-process">Cambio de alcance y tiempo</span>
+                <h3>Reajuste del Product Backlog frente al plazo de 1.5 semanas</h3>
+              </div>
+              <div class="case-flow">
+                <div class="flow-step flow-obstacle">
+                  <span class="flow-label">Obstáculo</span>
+                  <p>
+                    La planeación original contemplaba catálogos de clientes y regiones, códigos QR,
+                    listas de espera y correos automáticos pensados para varios meses, pero solo
+                    contamos con una semana y media real.
+                  </p>
+                </div>
+                <div class="flow-step flow-decision">
+                  <span class="flow-label">Decisión</span>
+                  <p>
+                    Priorizamos lo indispensable en el Product Backlog, pausamos en la columna
+                    <em>Backlog</em> las historias secundarias, acortamos los sprints a ~4 días y
+                    aplicamos límites WIP en <em>Doing</em> y <em>Review</em>.
+                  </p>
+                </div>
+                <div class="flow-step flow-result">
+                  <span class="flow-label">Resultado</span>
+                  <p>
+                    Completamos <strong>20 historias críticas (60 pts)</strong> sin tareas a medias
+                    y desplegamos en <strong>Mendix Cloud</strong> una aplicación funcional con 8/8
+                    pruebas aprobadas.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Caso 2: Obstáculo técnico en Mendix -->
+            <article class="case-card">
+              <div class="case-header">
+                <span class="case-tag case-tag-tech">Obstáculo técnico en Mendix</span>
+                <h3>Privacidad de mensajes directos en el chat por evento</h3>
+              </div>
+              <div class="case-flow">
+                <div class="flow-step flow-obstacle">
+                  <span class="flow-label">Obstáculo</span>
+                  <p>
+                    Al probar el chat por evento, los mensajes privados enviados de un Miembro al
+                    Organizador también se mostraban al resto de los participantes.
+                  </p>
+                </div>
+                <div class="flow-step flow-decision">
+                  <span class="flow-label">Decisión</span>
+                  <p>
+                    Ajustamos la regla de acceso (XPath) en la entidad de mensajes para filtrar
+                    únicamente el canal grupal o los mensajes donde el usuario es remitente o
+                    destinatario.
+                  </p>
+                </div>
+                <div class="flow-step flow-result">
+                  <span class="flow-label">Resultado</span>
+                  <p>
+                    Se aseguró la privacidad por rol en la comunicación interna y la prueba de
+                    seguridad del chat (<code>P7</code>) quedó aprobada sin incidencias.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-sm" aria-hidden="true">G</span>
+          <span><strong>GCS Event Manager</strong> · Evidencia del proceso ágil</span>
+        </div>
+        <p class="footer-note">
+          Metodología Scrumban · Desarrollado en Mendix y desplegado en Mendix Cloud
+        </p>
+      </div>
+    </footer>
+
+    <!-- Lightbox para lectura ampliada de cada captura -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-bar">
+          <div>
+            <span id="lightbox-kicker" class="lightbox-kicker"></span>
+            <h3 id="lightbox-title" class="lightbox-title"></h3>
+          </div>
+          <div class="lightbox-controls">
+            <button type="button" id="lightbox-prev" class="ctrl-btn" aria-label="Captura anterior">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button type="button" id="lightbox-next" class="ctrl-btn" aria-label="Siguiente captura">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button type="button" id="lightbox-close" class="ctrl-btn" aria-label="Cerrar vista ampliada" data-lightbox-close>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
