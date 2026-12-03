@@ -16,3 +16,6 @@ dist/
 *.db
 *.db-wal
 *.db-shm
+
+# url
+urls.txt
