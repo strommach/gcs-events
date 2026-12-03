@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Guía digital paso a paso para probar y demostrar GCS Event Manager en Mendix Cloud con datos ficticios, resultados esperados y validaciones controladas."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>GCS Event Manager — Guía de Prueba y Demostración</title>
+  </head>
+  <body>
+    <!-- Barra de navegación -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#inicio" class="brand" aria-label="Inicio Guía GCS Event Manager">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <span class="brand-text">GCS Event Manager</span>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <span class="brand-sub">Guía de prueba</span>
+        </a>
+
+        <nav class="nav" aria-label="Secciones de la guía">
+          <a href="#preparacion" class="nav-link">Preparación</a>
+          <a href="#pasos" class="nav-link">Paso a paso</a>
+          <a href="#tabla-referencia" class="nav-link">Tabla resumen</a>
+          <a href="#guion-vivo" class="nav-link">Presentación en vivo</a>
+        </nav>
+
+        <span class="cloud-pill">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+          </svg>
+          Mendix Cloud
+        </span>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- Portada -->
+      <section class="hero">
+        <div class="hero-backdrop" data-asset-bg="hero" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Guía de referencia y demostración · Global Consultancy Services
+            </div>
+            <h1 class="hero-title">Guía para probar GCS Event Manager</h1>
+            <p class="hero-lead">
+              Recorrido guiado con pasos numerados, datos ficticios listos para copiar y resultados
+              esperados para probar la aplicación junto al equipo.
+            </p>
+            <p class="hero-sub">
+              Diseñada para probar en cualquier navegador la aplicación construida en
+              <strong>Mendix</strong> y publicada en <strong>Mendix Cloud</strong>, incluyendo
+              validaciones controladas y un guion breve para presentar en vivo.
+            </p>
+            <div class="hero-actions">
+              <a href="#pasos" class="btn btn-primary">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+                Comenzar guía paso a paso
+              </a>
+              <a href="#guion-vivo" class="btn btn-ghost">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Ver secuencia para presentación (3 min)
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-summary" aria-label="Resumen de la guía">
+            <div class="summary-item">
+              <span class="summary-num">7</span>
+              <span class="summary-label">Pasos guiados con checklist</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-num">2</span>
+              <span class="summary-label">Validaciones controladas</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-num">3</span>
+              <span class="summary-label">Cuentas demo preconfiguradas</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-num">3 min</span>
+              <span class="summary-label">Secuencia lista para exponer</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Sección 1: Preparación (Cuentas demo y datos ficticios) -->
+      <section id="preparacion" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Antes de iniciar</span>
+            <h2 class="section-title">Cuentas demo y datos ficticios listos para usar</h2>
+            <p class="section-desc">
+              Haz clic en cualquier dato para copiarlo al portapapeles y agilizar la prueba en el
+              equipo del visitante.
+            </p>
+          </div>
+
+          <div class="prep-grid">
+            <!-- Cuentas de demostración -->
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge-primary" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Cuentas de demostración</h3>
+                  <p class="card-sub">Precargadas en Mendix Cloud · Clave común para pruebas</p>
+                </div>
+              </div>
+
+              <div class="credentials-list">
+                <div class="cred-row">
+                  <div class="cred-meta">
+                    <span class="role-tag role-org">Organizadora</span>
+                    <strong>Mariana Danae</strong>
+                  </div>
+                  <div class="cred-actions">
+                    <button type="button" class="copy-chip" data-copy="mariana.danae@gcs.com" title="Copiar correo">
+                      <code>mariana.danae@gcs.com</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="cred-row">
+                  <div class="cred-meta">
+                    <span class="role-tag role-staff">Staff</span>
+                    <strong>Diego Kaliz</strong>
+                  </div>
+                  <div class="cred-actions">
+                    <button type="button" class="copy-chip" data-copy="diego.kaliz@gcs.com" title="Copiar correo">
+                      <code>diego.kaliz@gcs.com</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="cred-row">
+                  <div class="cred-meta">
+                    <span class="role-tag role-member">Miembro</span>
+                    <strong>Mariana Angie</strong>
+                  </div>
+                  <div class="cred-actions">
+                    <button type="button" class="copy-chip" data-copy="mariana.angie@gcs.com" title="Copiar correo">
+                      <code>mariana.angie@gcs.com</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="password-bar">
+                <span>Contraseña para todas las cuentas demo:</span>
+                <button type="button" class="copy-chip copy-chip-accent" data-copy="gcs2026" title="Copiar contraseña">
+                  <code>gcs2026</code>
+                  <span class="copy-tag">Copiar</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Kit de datos ficticios -->
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge-violet" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" x2="8" y1="13" y2="13" />
+                    <line x1="16" x2="8" y1="17" y2="17" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Datos ficticios sugeridos</h3>
+                  <p class="card-sub">Valores de ejemplo para capturar durante el recorrido</p>
+                </div>
+              </div>
+
+              <dl class="fixture-list">
+                <div class="fixture-row">
+                  <dt>Evento</dt>
+                  <dd>
+                    <button type="button" class="copy-chip" data-copy="Foro Innovación GCS 2026">
+                      <span>Foro Innovación GCS 2026</span>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </dd>
+                </div>
+
+                <div class="fixture-row">
+                  <dt>Fechas</dt>
+                  <dd>
+                    <span class="inline-badges">
+                      <span class="data-pill">Inicio: 2026-12-18</span>
+                      <span class="data-pill data-pill-error">Error: 2026-12-16</span>
+                      <span class="data-pill data-pill-ok">Válida: 2026-12-19</span>
+                    </span>
+                  </dd>
+                </div>
+
+                <div class="fixture-row">
+                  <dt>Ubicación</dt>
+                  <dd>
+                    <button type="button" class="copy-chip" data-copy="Híbrido · Auditorio GCS CDMX">
+                      <span>Híbrido · Auditorio GCS CDMX</span>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </dd>
+                </div>
+
+                <div class="fixture-row">
+                  <dt>Tarea</dt>
+                  <dd>
+                    <button type="button" class="copy-chip" data-copy="Confirmar transmisión y pruebas de audio">
+                      <span>Confirmar transmisión y pruebas de audio</span>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </dd>
+                </div>
+
+                <div class="fixture-row">
+                  <dt>Mensaje chat</dt>
+                  <dd>
+                    <button type="button" class="copy-chip" data-copy="Bienvenidos al Foro Innovación GCS 2026, arrancamos a las 9:00.">
+                      <span>Bienvenidos al Foro Innovación GCS 2026, arrancamos a las 9:00.</span>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 2: Guía interactiva paso a paso -->
+      <section id="pasos" class="section section-alt">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header" style="margin-bottom: 0;">
+              <span class="section-kicker">Recorrido interactivo</span>
+              <h2 class="section-title">Guía paso a paso para el visitante</h2>
+              <p class="section-desc">
+                Marca cada paso conforme lo completes en la aplicación para verificar que todos los
+                flujos y validaciones funcionen según lo esperado.
+              </p>
+            </div>
+
+            <div class="progress-panel" aria-live="polite">
+              <div class="progress-top">
+                <strong id="progress-label">0 de 7 pasos completados</strong>
+                <button type="button" id="reset-progress-btn" class="btn-link">Reiniciar</button>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="progress-bar-wrap">
+                <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <ol class="steps-list">
+            <!-- Paso 1 -->
+            <li class="step-card" data-step="1">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">01</span>
+                  <div>
+                    <span class="step-module">Acceso y Panel de inicio</span>
+                    <h3>Iniciar sesión como Organizadora</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="1" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    Abre la pantalla de inicio de sesión de <strong>GCS Event Manager</strong>,
+                    ingresa el correo <code>mariana.danae@gcs.com</code> y la contraseña
+                    <code>gcs2026</code>, y haz clic en <strong>Iniciar sesión</strong>.
+                  </p>
+                  <div class="step-chips">
+                    <button type="button" class="copy-chip" data-copy="mariana.danae@gcs.com">
+                      <code>mariana.danae@gcs.com</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                    <button type="button" class="copy-chip" data-copy="gcs2026">
+                      <code>gcs2026</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <p>
+                    Se abre el panel principal de <em>Global Consultancy Services</em> con los
+                    contadores de <strong>Mis eventos</strong>, <strong>Eventos publicados disponibles</strong>
+                    y <strong>Mis tareas pendientes</strong>, junto con el botón
+                    <strong>+ Nuevo Evento</strong>.
+                  </p>
+                  <button type="button" class="ref-shot-btn" data-lightbox-index="0">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="14" x="3" y="5" rx="2" />
+                      <circle cx="8.5" cy="10.5" r="1.5" />
+                      <path d="m21 15-5-5L5 21" />
+                    </svg>
+                    Ver referencia visual (Panel de inicio)
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 2 -->
+            <li class="step-card step-card-validation" data-step="2">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">02</span>
+                  <div>
+                    <span class="step-module">
+                      Eventos · <span class="badge-validation">Incluye validación controlada</span>
+                    </span>
+                    <h3>Validar fechas y crear un evento corporativo</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="2" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    Haz clic en <strong>+ Nuevo Evento</strong> y llena el formulario con:
+                  </p>
+                  <ul class="mini-data">
+                    <li><strong>Evento:</strong> Foro Innovación GCS 2026</li>
+                    <li><strong>Descripción:</strong> Encuentro demostrativo con clientes para revisar iniciativas y próximos talleres.</li>
+                    <li><strong>Modalidad / Ubicación:</strong> Híbrido · Auditorio GCS CDMX</li>
+                    <li><strong>Estatus:</strong> <code>Published</code></li>
+                  </ul>
+                  <p class="step-subaction">
+                    <strong>Prueba de error controlado:</strong> coloca primero
+                    <code>Fecha Inicio: 2026-12-18</code> y <code>Fecha Final: 2026-12-16</code> y
+                    pulsa <strong>Guardar</strong>. Después corrige <code>Fecha Final</code> a
+                    <code>2026-12-19</code> y vuelve a pulsar <strong>Guardar</strong>.
+                  </p>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <div class="outcome-callout outcome-warn">
+                    <strong>Con fecha invertida:</strong> el sistema bloquea el guardado y muestra
+                    la alerta <em>“La fecha final no puede ser anterior a la fecha de inicio.”</em>
+                  </div>
+                  <div class="outcome-callout outcome-ok">
+                    <strong>Con fecha corregida:</strong> el evento se guarda, abre su vista de
+                    detalle con el rol <em>Organizador</em> y queda visible tanto en
+                    <strong>Eventos</strong> como en <strong>Explorar</strong>.
+                  </div>
+                  <button type="button" class="ref-shot-btn" data-lightbox-index="1">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="14" x="3" y="5" rx="2" />
+                      <circle cx="8.5" cy="10.5" r="1.5" />
+                      <path d="m21 15-5-5L5 21" />
+                    </svg>
+                    Ver referencia visual (Explorar publicados)
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 3 -->
+            <li class="step-card" data-step="3">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">03</span>
+                  <div>
+                    <span class="step-module">Miembros y roles</span>
+                    <h3>Registrar un asistente / miembro con datos válidos</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="3" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    Dentro del evento recién creado, abre la pestaña <strong>Miembros</strong>. En
+                    <em>Agregar miembro al evento</em>, ingresa el correo
+                    <code>diego.kaliz@gcs.com</code>, selecciona el rol <strong>Staff</strong> y
+                    pulsa <strong>+ Agregar</strong>.
+                  </p>
+                  <div class="step-chips">
+                    <button type="button" class="copy-chip" data-copy="diego.kaliz@gcs.com">
+                      <code>diego.kaliz@gcs.com</code>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                    <span class="data-pill">Rol: Staff</span>
+                  </div>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <p>
+                    Aparece el mensaje de confirmación
+                    <em>“Diego Kaliz fue agregado como Staff.”</em> y el asistente queda listado en
+                    la tabla de miembros del evento con su correo, área y etiqueta de rol
+                    <strong>Staff</strong>.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 4 -->
+            <li class="step-card step-card-validation" data-step="4">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">04</span>
+                  <div>
+                    <span class="step-module">
+                      Miembros · <span class="badge-validation">Validación controlada</span>
+                    </span>
+                    <h3>Intentar registrar nuevamente al mismo asistente</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="4" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    En la misma pestaña <strong>Miembros</strong>, escribe de nuevo
+                    <code>diego.kaliz@gcs.com</code> en el campo de correo (con cualquier rol) y
+                    pulsa <strong>+ Agregar</strong>.
+                  </p>
+                  <p class="step-tip">
+                    <em>Opcional:</em> también puedes probar con un correo inexistente como
+                    <code>externo.demo@gcs.com</code> para verificar la validación de usuario no
+                    registrado.
+                  </p>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <div class="outcome-callout outcome-warn">
+                    <strong>Registro duplicado bloqueado:</strong> la aplicación muestra la alerta
+                    <em>“Diego Kaliz ya pertenece a este evento.”</em> y evita duplicar al
+                    participante en la lista.
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 5 -->
+            <li class="step-card" data-step="5">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">05</span>
+                  <div>
+                    <span class="step-module">Tareas por evento</span>
+                    <h3>Crear una tarea y asignarla a un responsable</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="5" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    Abre la pestaña <strong>Tareas</strong> dentro del evento y completa el
+                    formulario <em>Nueva tarea para el evento</em>:
+                  </p>
+                  <ul class="mini-data">
+                    <li><strong>Tarea:</strong> Confirmar transmisión y pruebas de audio</li>
+                    <li><strong>Estado:</strong> <code>Pending</code> · <strong>Prioridad:</strong> <code>High</code></li>
+                    <li><strong>Fecha de Vencimiento:</strong> <code>2026-12-17</code></li>
+                    <li><strong>Responsable:</strong> <code>Diego Kaliz (staff)</code></li>
+                  </ul>
+                  <p class="step-subaction">Pulsa <strong>Guardar tarea</strong>.</p>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <p>
+                    Se muestra el aviso <em>“Tarea creada correctamente.”</em> y la nueva fila
+                    aparece en la tabla vinculada al evento, con prioridad <strong>High</strong>,
+                    fecha límite y responsable <strong>Diego Kaliz</strong>.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 6 -->
+            <li class="step-card" data-step="6">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">06</span>
+                  <div>
+                    <span class="step-module">Seguimiento de tareas</span>
+                    <h3>Cambiar el estado de la tarea y confirmar el seguimiento</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="6" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    En la tabla de tareas del evento, abre el selector de <strong>Estado</strong> en
+                    la fila de <em>Confirmar transmisión y pruebas de audio</em> y cámbialo de
+                    <code>Pending</code> a <code>InProgress</code>. Luego abre la sección superior
+                    <strong>Tareas</strong> y selecciona el filtro <em>Todas las de mis eventos</em>.
+                  </p>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <p>
+                    El estado se actualiza de inmediato sin recargar toda la página y se refleja con
+                    el valor <strong>InProgress</strong> tanto dentro del evento como en la vista
+                    global <strong>Pendientes y Tareas</strong> (también puede pasarse a
+                    <code>Completed</code> para ver subir el contador de completadas).
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Paso 7 -->
+            <li class="step-card" data-step="7">
+              <div class="step-head">
+                <div class="step-id">
+                  <span class="step-number">07</span>
+                  <div>
+                    <span class="step-module">Comunicación integrada</span>
+                    <h3>Enviar un mensaje en el chat del evento</h3>
+                  </div>
+                </div>
+                <label class="step-check">
+                  <input type="checkbox" class="step-checkbox" data-step-id="7" />
+                  <span>Completado</span>
+                </label>
+              </div>
+
+              <div class="step-grid">
+                <div class="step-col">
+                  <h4>Acción del visitante</h4>
+                  <p>
+                    Regresa al evento y abre la pestaña <strong>Chat</strong>. Mantén seleccionado
+                    <code>Todos en el evento (Grupal)</code>, escribe el mensaje de prueba y haz
+                    clic en <strong>Enviar</strong>. Si deseas probar mensajería privada, selecciona
+                    a <code>Diego Kaliz</code> en <em>Destinatario</em> y envía un segundo mensaje.
+                  </p>
+                  <div class="step-chips">
+                    <button
+                      type="button"
+                      class="copy-chip"
+                      data-copy="Bienvenidos al Foro Innovación GCS 2026, arrancamos a las 9:00."
+                    >
+                      <span>Bienvenidos al Foro Innovación GCS 2026, arrancamos a las 9:00.</span>
+                      <span class="copy-tag">Copiar</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="step-col step-expected">
+                  <h4>Resultado esperado</h4>
+                  <p>
+                    El mensaje aparece de inmediato en el historial del evento identificado con el
+                    rol <strong>Organizador</strong> y la etiqueta <em>Grupal</em> (o
+                    <em>Privado → Diego Kaliz</em> si fue directo, visible únicamente para remitente
+                    y destinatario).
+                  </p>
+                  <button type="button" class="ref-shot-btn" data-lightbox-index="2">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="14" x="3" y="5" rx="2" />
+                      <circle cx="8.5" cy="10.5" r="1.5" />
+                      <path d="m21 15-5-5L5 21" />
+                    </svg>
+                    Ver referencia visual (Detalle y Chat)
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Sección 3: Tabla resumen de referencia rápida -->
+      <section id="tabla-referencia" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header" style="margin-bottom: 0;">
+              <span class="section-kicker">Referencia rápida</span>
+              <h2 class="section-title">Tabla resumen de pasos y resultados esperados</h2>
+              <p class="section-desc">
+                Vista condensada para consultar durante la prueba o imprimir como hoja de apoyo.
+              </p>
+            </div>
+
+            <div class="filter-pills" role="group" aria-label="Filtrar pasos de la tabla">
+              <button type="button" class="filter-btn active" data-filter="all">Todos (7)</button>
+              <button type="button" class="filter-btn" data-filter="flow">Flujo principal</button>
+              <button type="button" class="filter-btn" data-filter="validation">Validaciones</button>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div class="table-wrap">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th style="width: 78px;">Paso</th>
+                    <th style="width: 44%;">Acción del visitante</th>
+                    <th>Resultado esperado</th>
+                  </tr>
+                </thead>
+                <tbody id="ref-table-body">
+                  <tr data-kind="flow">
+                    <td><span class="tbl-step">1</span></td>
+                    <td>Iniciar sesión con la cuenta organizadora demo (<code>mariana.danae@gcs.com</code> / <code>gcs2026</code>).</td>
+                    <td>Accede al panel de inicio con los contadores de eventos, publicados y tareas pendientes.</td>
+                  </tr>
+                  <tr data-kind="validation">
+                    <td><span class="tbl-step tbl-step-warn">2</span></td>
+                    <td>Crear el evento <em>Foro Innovación GCS 2026</em> probando primero una fecha final anterior a la inicial y luego corrigiéndola en estado <code>Published</code>.</td>
+                    <td>Con fechas invertidas muestra alerta y bloquea el guardado; al corregirla, el evento se guarda y aparece en <strong>Eventos</strong> y <strong>Explorar</strong>.</td>
+                  </tr>
+                  <tr data-kind="flow">
+                    <td><span class="tbl-step">3</span></td>
+                    <td>Registrar un miembro con correo válido (<code>diego.kaliz@gcs.com</code>) y rol <strong>Staff</strong> desde la pestaña <strong>Miembros</strong>.</td>
+                    <td>Se muestra confirmación y el participante queda asociado al evento con su rol visible.</td>
+                  </tr>
+                  <tr data-kind="validation">
+                    <td><span class="tbl-step tbl-step-warn">4</span></td>
+                    <td>Intentar registrar nuevamente a <code>diego.kaliz@gcs.com</code> en el mismo evento.</td>
+                    <td>La aplicación muestra el aviso <em>“Diego Kaliz ya pertenece a este evento.”</em> y bloquea la inscripción duplicada.</td>
+                  </tr>
+                  <tr data-kind="flow">
+                    <td><span class="tbl-step">5</span></td>
+                    <td>Crear la tarea <em>Confirmar transmisión y pruebas de audio</em> con prioridad <code>High</code> y asignarla a <strong>Diego Kaliz</strong>.</td>
+                    <td>La tarea se guarda y aparece vinculada al evento, fecha límite y responsable asignado.</td>
+                  </tr>
+                  <tr data-kind="flow">
+                    <td><span class="tbl-step">6</span></td>
+                    <td>Cambiar el estado de la tarea de <code>Pending</code> a <code>InProgress</code> (o <code>Completed</code>).</td>
+                    <td>El nuevo estado se refleja de inmediato en la pestaña del evento y en la vista general <strong>Tareas</strong>.</td>
+                  </tr>
+                  <tr data-kind="flow">
+                    <td><span class="tbl-step">7</span></td>
+                    <td>Enviar un mensaje grupal (y opcionalmente uno privado) en la pestaña <strong>Chat</strong> del evento.</td>
+                    <td>El mensaje queda registrado con el rol del remitente y la visibilidad correspondiente (grupal o privado).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 4: Secuencia recomendada para la presentación en vivo -->
+      <section id="guion-vivo" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Guion seleccionado para exponer</span>
+            <h2 class="section-title">Secuencia recomendada para la presentación en vivo</h2>
+            <p class="section-desc">
+              Una ruta sencilla de <strong>3 minutos</strong> en una sola sesión (sin cambiar de
+              navegador ni perder ritmo), que cubre el flujo principal y demuestra
+              <strong>dos validaciones controladas</strong> frente al público.
+            </p>
+          </div>
+
+          <div class="live-layout">
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-time">0:00 – 0:30</div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h3>1. Inicio de sesión y panorama general</h3>
+                    <span class="tag-live">Flujo base</span>
+                  </div>
+                  <p>
+                    Entrar con <code>mariana.danae@gcs.com</code> / <code>gcs2026</code>. Mostrar
+                    en 15 segundos el <strong>Panel de inicio</strong> y la vista
+                    <strong>Explorar</strong> con los eventos publicados de GCS.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item timeline-item-highlight">
+                <div class="timeline-time">0:30 – 1:15</div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h3>2. Crear evento + Error controlado de fechas</h3>
+                    <span class="tag-validation">Validación controlada #1</span>
+                  </div>
+                  <p>
+                    Pulsar <strong>+ Nuevo Evento</strong>, capturar <em>Foro Innovación GCS 2026</em>
+                    con <code>Fecha Final</code> anterior a <code>Fecha Inicio</code> y pulsar
+                    <strong>Guardar</strong> para evidenciar la alerta de validación. Corregir la
+                    fecha, marcar <code>Published</code> y guardar.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item timeline-item-highlight">
+                <div class="timeline-time">1:15 – 1:55</div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h3>3. Alta de miembro + Bloqueo de registro duplicado</h3>
+                    <span class="tag-validation">Validación controlada #2</span>
+                  </div>
+                  <p>
+                    En la pestaña <strong>Miembros</strong>, agregar a
+                    <code>diego.kaliz@gcs.com</code> como <strong>Staff</strong>. Inmediatamente
+                    intentar agregarlo otra vez para mostrar en pantalla el bloqueo:
+                    <em>“Diego Kaliz ya pertenece a este evento.”</em>
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-time">1:55 – 2:35</div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h3>4. Crear tarea, asignar responsable y actualizar estado</h3>
+                    <span class="tag-live">Seguimiento</span>
+                  </div>
+                  <p>
+                    En <strong>Tareas</strong>, crear <em>Confirmar transmisión y pruebas de audio</em>
+                    asignada a <strong>Diego Kaliz</strong>. Cambiar su estado de
+                    <code>Pending</code> a <code>InProgress</code> y abrir la pestaña superior
+                    <strong>Tareas</strong> para confirmar que el seguimiento se actualiza al instante.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-time">2:35 – 3:00</div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h3>5. Cierre en el Chat integrado por evento</h3>
+                    <span class="tag-live">Comunicación</span>
+                  </div>
+                  <p>
+                    Volver a la pestaña <strong>Chat</strong> del evento y enviar un mensaje grupal
+                    de bienvenida, destacando cómo toda la coordinación queda centralizada en
+                    <strong>Mendix Cloud</strong>.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <aside class="live-aside">
+              <div class="presenter-card">
+                <div class="presenter-media">
+                  <img
+                    data-asset="team"
+                    alt="Equipo revisando la demostración en conjunto"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="presenter-body">
+                  <h3>Consejos para el equipo durante la demo</h3>
+                  <ul class="tips-list">
+                    <li>
+                      <strong>Una sola sesión:</strong> toda la secuencia corre con la cuenta
+                      organizadora sin cierres ni cambios de ventana.
+                    </li>
+                    <li>
+                      <strong>Si repiten la demo:</strong> agreguen un sufijo al título del evento
+                      (por ejemplo, <em>Foro Innovación GCS 2026 - Demo 2</em>) para distinguirlo
+                      al instante.
+                    </li>
+                    <li>
+                      <strong>Enfatizar el control de errores:</strong> pausen 3 segundos al aparecer
+                      las alertas de fechas invertidas y miembro duplicado para que el público vea
+                      la validación real.
+                    </li>
+                    <li>
+                      <strong>Invitar al visitante:</strong> después de los 3 minutos, pueden ceder
+                      el teclado usando la sección <em>Paso a paso</em> como checklist.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-sm" aria-hidden="true">G</span>
+          <span><strong>GCS Event Manager</strong> · Guía de prueba y demostración</span>
+        </div>
+        <p class="footer-note">
+          Aplicación en Mendix y Mendix Cloud · Equipo GCS (Mariana Danae, Mariana Angie, Diego Kaliz y Orlando Daniel)
+        </p>
+      </div>
+    </footer>
+
+    <!-- Notificación breve de copiado -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Visor ampliado (Lightbox) para capturas de referencia -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-bar">
+          <div>
+            <span id="lightbox-step" class="lightbox-step"></span>
+            <h3 id="lightbox-title" class="lightbox-title"></h3>
+          </div>
+          <div class="lightbox-controls">
+            <button type="button" id="lightbox-prev" class="lightbox-btn" aria-label="Captura anterior">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button type="button" id="lightbox-next" class="lightbox-btn" aria-label="Siguiente captura">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button type="button" id="lightbox-close" class="lightbox-btn" aria-label="Cerrar vista ampliada" data-lightbox-close>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
